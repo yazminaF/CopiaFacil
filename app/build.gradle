@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'cl.yamifuentes.copiafacil'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cl.yamifuentes.copiafacil.acceso'
+        minSdk 28
+        targetSdk 34
+        versionCode 7
+        versionName '0.7'
+    }
+    buildTypes {
+        debug {
+            applicationIdSuffix '.dev'
+            versionNameSuffix '-dev'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
